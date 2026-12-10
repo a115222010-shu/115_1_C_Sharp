@@ -43,5 +43,10 @@ namespace Friend_File
             // 關閉表單。
             this.Close();
         }
+
+        private void nameTextBox_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -37,24 +37,28 @@
             // promptLabel
             // 
             this.promptLabel.AutoSize = true;
-            this.promptLabel.Location = new System.Drawing.Point(12, 19);
+            this.promptLabel.Location = new System.Drawing.Point(18, 26);
+            this.promptLabel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.promptLabel.Name = "promptLabel";
-            this.promptLabel.Size = new System.Drawing.Size(109, 13);
+            this.promptLabel.Size = new System.Drawing.Size(139, 18);
             this.promptLabel.TabIndex = 0;
             this.promptLabel.Text = "輸入朋友的名字:";
             // 
             // nameTextBox
             // 
-            this.nameTextBox.Location = new System.Drawing.Point(127, 16);
+            this.nameTextBox.Location = new System.Drawing.Point(190, 22);
+            this.nameTextBox.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.nameTextBox.Name = "nameTextBox";
-            this.nameTextBox.Size = new System.Drawing.Size(153, 20);
+            this.nameTextBox.Size = new System.Drawing.Size(228, 29);
             this.nameTextBox.TabIndex = 1;
+            this.nameTextBox.TextChanged += new System.EventHandler(this.nameTextBox_TextChanged);
             // 
             // writeNameButton
             // 
-            this.writeNameButton.Location = new System.Drawing.Point(70, 56);
+            this.writeNameButton.Location = new System.Drawing.Point(105, 78);
+            this.writeNameButton.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.writeNameButton.Name = "writeNameButton";
-            this.writeNameButton.Size = new System.Drawing.Size(75, 23);
+            this.writeNameButton.Size = new System.Drawing.Size(112, 32);
             this.writeNameButton.TabIndex = 2;
             this.writeNameButton.Text = "寫名字";
             this.writeNameButton.UseVisualStyleBackColor = true;
@@ -62,9 +66,10 @@
             // 
             // exitButton
             // 
-            this.exitButton.Location = new System.Drawing.Point(151, 56);
+            this.exitButton.Location = new System.Drawing.Point(226, 78);
+            this.exitButton.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.exitButton.Name = "exitButton";
-            this.exitButton.Size = new System.Drawing.Size(75, 23);
+            this.exitButton.Size = new System.Drawing.Size(112, 32);
             this.exitButton.TabIndex = 3;
             this.exitButton.Text = "退出";
             this.exitButton.UseVisualStyleBackColor = true;
@@ -72,13 +77,14 @@
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 18F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(296, 96);
+            this.ClientSize = new System.Drawing.Size(444, 133);
             this.Controls.Add(this.exitButton);
             this.Controls.Add(this.writeNameButton);
             this.Controls.Add(this.nameTextBox);
             this.Controls.Add(this.promptLabel);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "Form1";
             this.Text = "朋友檔案";
             this.ResumeLayout(false);
